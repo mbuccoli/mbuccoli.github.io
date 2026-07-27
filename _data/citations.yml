@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-07-20'
+  last_updated: '2026-07-27'
 papers:
   UXR-R4IAAAAJ:35N4QoGY0k4C:
     citations: 7
     title: Using multi-dimensional correlation for matching and alignment of mocap and video signals
     year: '2017'
   UXR-R4IAAAAJ:3s1wT3WcHBgC:
-    citations: 52
+    citations: 53
     title: 'Virtual reality and choreographic practice: The potential for new creative methods'
     year: '2019'
   UXR-R4IAAAAJ:4OULZ7Gr8RgC:
@@ -76,7 +76,7 @@ papers:
   UXR-R4IAAAAJ:g5m5HwL7SMYC:
     citations: 13
     title: 'Beat tracking using recurrent neural network: a transfer learning approach'
-    year: '2018'
+    year: '2016'
   UXR-R4IAAAAJ:maZDTaKrznsC:
     citations: 11
     title: A dimensional contextual semantic model for music description and retrieval
