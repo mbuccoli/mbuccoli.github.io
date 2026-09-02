@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-07-27'
+  last_updated: '2026-09-02'
 papers:
   UXR-R4IAAAAJ:35N4QoGY0k4C:
     citations: 7
     title: Using multi-dimensional correlation for matching and alignment of mocap and video signals
     year: '2017'
   UXR-R4IAAAAJ:3s1wT3WcHBgC:
-    citations: 53
+    citations: 54
     title: 'Virtual reality and choreographic practice: The potential for new creative methods'
     year: '2019'
   UXR-R4IAAAAJ:4OULZ7Gr8RgC:
@@ -18,15 +18,15 @@ papers:
     title: Real-time multichannel speech separation and enhancement using a beamspace-domain-based lightweight CNN
     year: '2023'
   UXR-R4IAAAAJ:HoB7MX3m0LUC:
-    citations: 19
+    citations: 20
     title: 'Time is not on my side: network latency, presence and performance in remote music interaction'
     year: '2018'
   UXR-R4IAAAAJ:JV2RwH3_ST0C:
-    citations: 64
+    citations: 61
     title: Feature-based analysis of the effects of packet delay on networked musical interactions
     year: '2015'
   UXR-R4IAAAAJ:M05iB0D1s5AC:
-    citations: 33
+    citations: 34
     title: 'WhoLoDancE: Whole-body Interaction Learning for Dance Education'
     year: '2018'
   UXR-R4IAAAAJ:M3NEmzRMIkIC:
@@ -42,7 +42,7 @@ papers:
     title: Linking signal and semantic representations of musical content for music information retrieval
     year: '2017'
   UXR-R4IAAAAJ:ZHo1McVdvXMC:
-    citations: 7
+    citations: 6
     title: Three-dimensional mapping of high-level music features for music browsing
     year: '2019'
   UXR-R4IAAAAJ:_xSYboBqXhAC:
@@ -62,7 +62,7 @@ papers:
     title: A HIGHER-DIMENSIONAL EXPANSION OF AFFECTIVE NORMS FOR ENGLISH TERMS FOR MUSIC TAGGING
     year: '2016'
   UXR-R4IAAAAJ:d1gkVwhDpl0C:
-    citations: 32
+    citations: 29
     title: Unsupervised feature learning for bootleg detection using deep learning architectures
     year: '2014'
   UXR-R4IAAAAJ:f2IySw72cVMC:
@@ -70,15 +70,15 @@ papers:
     title: An empirical evaluation of in-car acoustic measurements for the sports car scenario
     year: '2024'
   UXR-R4IAAAAJ:fPk4N6BV_jEC:
-    citations: 32
+    citations: 29
     title: Automatic playlist generation using convolutional neural networks and recurrent neural networks
     year: '2019'
   UXR-R4IAAAAJ:g5m5HwL7SMYC:
     citations: 13
     title: 'Beat tracking using recurrent neural network: a transfer learning approach'
-    year: '2016'
+    year: '2018'
   UXR-R4IAAAAJ:maZDTaKrznsC:
-    citations: 11
+    citations: 10
     title: A dimensional contextual semantic model for music description and retrieval
     year: '2015'
   UXR-R4IAAAAJ:pqnbT2bcN3wC:
@@ -94,7 +94,7 @@ papers:
     title: "A Presence\u2010and Performance\u2010Driven Framework to Investigate Interactive Networked Music Learning Scenarios"
     year: '2019'
   UXR-R4IAAAAJ:u-x6o8ySG0sC:
-    citations: 15
+    citations: 14
     title: A music search engine based on semantic text-based query
     year: '2013'
   UXR-R4IAAAAJ:u5HHmVD_uO8C:
@@ -102,6 +102,6 @@ papers:
     title: A music search engine based on semantic text based queries
     year: '2011'
   UXR-R4IAAAAJ:yD5IFk8b50cC:
-    citations: 11
+    citations: 12
     title: 'Towards a general framework for the annotation of dance motion sequences: A framework and toolkit for collecting movement descriptions as ground-truth datasets'
     year: '2023'
