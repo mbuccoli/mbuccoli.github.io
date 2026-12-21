@@ -1,10 +1,8 @@
 cv:
   name: Michele Buccoli
-  label: Senior Audio Scientist
+  headline: Senior Audio Scientist
   email: michele.buccoli@outlook.it
   location: Milan, Italy
-  image: ""
-  summary: Senior audio scientist specialized in speech audio signals for low-cost applications
 
   social_networks:
     - network: GitHub
@@ -13,13 +11,16 @@ cv:
       username: michelebuccoli
 
   sections:
+    Summary:
+      - Senior audio scientist specialized in speech audio signals for low-cost applications
+
     Education:
       - institution: Politecnico di Milano
         location: Milan, Italy
         area: TLC Engineering
         studyType: PhD
-        start_date: 2013
-        end_date: 2016
+        start_date: "2013"
+        end_date: "2016"
         summary: Linking signal and semantic representations of musical content for music information retrieval
         highlights:
           - Music Information Retrieval
@@ -32,21 +33,21 @@ cv:
         location: Milan, Italy
         area: Computer Engineering - Sound and Music
         studyType: M. Sc. Engineering
-        start_date: 2010
-        end_date: 2013
+        start_date: "2010"
+        end_date: "2013"
 
       - institution: Università di Pisa
         location: Pisa, Italy
         area: Computer Engineering
         studyType: B. Sc. Engineering
-        start_date: 2007
-        end_date: 2010
+        start_date: "2007"
+        end_date: "2010"
 
     Experience:
       - company: BdSound S.r.l.
         position: Sr Innovation Scientist
         location: Milan, Italy
-        start_date: 2019
+        start_date: "2019"
         end_date: present
         summary: >
           Co-lead the innovation department of BdSound, coordinating the machine learning team, 
@@ -61,8 +62,8 @@ cv:
       - company: Politecnico di Milano
         position: postdoc researcher
         location: Milan, Italy
-        start_date: 2016
-        end_date: 2018
+        start_date: "2016"
+        end_date: "2018"
         summary: >
           Participation to projects WhoLoDance and InterMusic
         highlights:
@@ -72,8 +73,8 @@ cv:
       - company: ST MicroElectronics
         position: Intern
         location: Milan, Italy
-        start_date: 2013
-        end_date: 2013
+        start_date: "2013"
+        end_date: "2013"
         highlights:
           - internship on the active noise cancellation
 
@@ -102,8 +103,8 @@ cv:
       - title: Linking signal and semantic representations of musical content for music information retrieval
         authors:
           - Michele Buccoli
-        publisher: Politecnico di Milano
-        releaseDate: "2017"
+        journal: Politecnico di Milano
+        date: "2017"
         url: https://www.politesi.polimi.it/handle/10589/132057
         summary: >
           A unified framework is proposed to connect low‑level audio signal features with high‑level semantic
@@ -118,8 +119,8 @@ cv:
           - DG Garao
           - Giacomo Verticale
           - Augusto Sarti
-        publisher: Journal of the Audio Engineering Society
-        releaseDate: "2015"
+        journal: Journal of the Audio Engineering Society
+        date: "2015"
         url: https://secure.aes.org/forum/pubs/journal/?elib=18047
         # summary:
 
@@ -131,8 +132,8 @@ cv:
           - Michele Buccoli
           - Massimiliano Zanoni
           - Augusto Sarti
-        publisher: Body, Space & Technology
-        releaseDate: 2019
+        journal: Body, Space & Technology
+        date: "2019"
         url: https://www.bstjournal.com/articles/10.16995/bst.305/
         #summary:
 
@@ -146,8 +147,8 @@ cv:
           - Enrico Pietrocola
           - Filippo Berbenni
           - Giovanni Cospito
-        publisher: Wireless Communications and Mobile Computing
-        releaseDate: 2019
+        journal: Wireless Communications and Mobile Computing
+        date: "2019"
         url: https://onlinelibrary.wiley.com/doi/10.1155/2019/4593853
 
       - title: "Towards a general framework for the annotation of dance motion sequences: A framework and toolkit for collecting movement descriptions as ground-truth datasets"
@@ -159,8 +160,8 @@ cv:
           - Aristotelis Kasomoulis
           - Augusto Sarti
           - Yannis Ioannidis
-        publisher: Multimedia Tools and Applications
-        releaseDate: 2023
+        journal: Multimedia Tools and Applications
+        date: "2023"
         url: https://link.springer.com/article/10.1007/s11042-022-12602-y
 
       - title: A music search engine based on semantic text-based query
@@ -169,8 +170,8 @@ cv:
           - Massimiliano Zanoni
           - Augusto Sarti
           - Stefano Tubaro
-        publisher: 2013 IEEE 15th International Workshop on Multimedia Signal Processing (MMSP)
-        releaseDate: 2013
+        journal: 2013 IEEE 15th International Workshop on Multimedia Signal Processing (MMSP)
+        date: "2013"
         url:
         summary:
 
@@ -181,8 +182,8 @@ cv:
           - Massimiliano Zanoni
           - Augusto Sarti
           - Stefano Tubaro
-        publisher: 2014 IEEE International Workshop on Information Forensics and Security (WIFS)
-        releaseDate: 2014
+        journal: 2014 IEEE International Workshop on Information Forensics and Security (WIFS)
+        date: "2014"
         url:
         summary:
 
@@ -193,8 +194,8 @@ cv:
           - Massimiliano Zanoni
           - Augusto Sarti
           - Stefano Tubaro
-        publisher: 2015 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
-        releaseDate: 2015
+        journal: 2015 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+        date: "2015"
         url:
         summary:
 
@@ -205,8 +206,8 @@ cv:
           - Francesco Setragno
           - Fabio Antonacci
           - Augusto Sarti
-        publisher: 2015 23rd European Signal Processing Conference (EUSIPCO)
-        releaseDate: 2015
+        journal: 2015 23rd European Signal Processing Conference (EUSIPCO)
+        date: "2015"
         url:
         summary:
 
@@ -217,8 +218,8 @@ cv:
           - Augusto Sarti
           - Stefano Tubaro
           - Davide Andreoletti
-        publisher: 2016 24th European Signal Processing Conference (EUSIPCO)
-        releaseDate: 2016
+        journal: 2016 24th European Signal Processing Conference (EUSIPCO)
+        date: "2016"
         url:
         summary:
 
@@ -229,8 +230,8 @@ cv:
           - George Fazekas
           - Augusto Sarti
           - Mark Sandler
-        publisher: Proceedings of the 17th International Society for Music Information Retrieval Conference (ISMIR)
-        releaseDate: 2016
+        journal: Proceedings of the 17th International Society for Music Information Retrieval Conference (ISMIR)
+        date: "2016"
         url:
         summary:
 
@@ -241,8 +242,8 @@ cv:
           - Massimiliano Zanoni
           - Fabio Antonacci
           - Augusto Sarti
-        publisher: 2017 IEEE 19th International Workshop on Multimedia Signal Processing (MMSP)
-        releaseDate: 2017
+        journal: 2017 IEEE 19th International Workshop on Multimedia Signal Processing (MMSP)
+        date: "2017"
         url:
         summary:
 
@@ -253,8 +254,8 @@ cv:
           - Massimiliano Zanoni
           - Fabio Antonacci
           - Augusto Sarti
-        publisher: 2018 26th European Signal Processing Conference (EUSIPCO)
-        releaseDate: 2018
+        journal: 2018 26th European Signal Processing Conference (EUSIPCO)
+        date: "2018"
         url:
         summary:
 
@@ -268,8 +269,8 @@ cv:
           - Giovanni Cospito
           - Enrico Pietrocola
           - Filippo Berbenni
-        publisher: 2018 23rd Conference of Open Innovations Association (FRUCT)
-        releaseDate: 2018
+        journal: 2018 23rd Conference of Open Innovations Association (FRUCT)
+        date: "2018"
         url:
         summary:
 
@@ -282,8 +283,8 @@ cv:
           - Giovanni Cospito
           - Enrico Pietrocola
           - Filippo Berbenni
-        publisher: XXII Colloquio di Informatica Musicale (CIM)
-        releaseDate: 2018
+        journal: XXII Colloquio di Informatica Musicale (CIM)
+        date: "2018"
         url:
         summary:
 
@@ -294,8 +295,8 @@ cv:
           - Massimiliano Zanoni
           - Michele Buccoli
           - Augusto Sarti
-        publisher: 2019 27th European Signal Processing Conference (EUSIPCO)
-        releaseDate: 2019
+        journal: 2019 27th European Signal Processing Conference (EUSIPCO)
+        date: "2019"
         url:
         summary:
 
@@ -311,8 +312,8 @@ cv:
           - Antonio Grosso
           - Fabio Antonacci
           - Augusto Sarti
-        publisher: ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
-        releaseDate: 2023
+        journal: ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+        date: "2023"
         url:
         summary:
 
@@ -324,8 +325,8 @@ cv:
           - M. Buccoli
           - S. Pecorino
           - A. Grosso
-        publisher: 2024 AES 5th International Conference on Automotive Audio
-        releaseDate: 2024
+        journal: 2024 AES 5th International Conference on Automotive Audio
+        date: "2024"
         url:
         summary:
 
@@ -337,8 +338,8 @@ cv:
           - L. Menescardi
           - M. Buccoli
           - S. Pecorino
-        publisher: 2024 AES 5th International Conference on Automotive Audio
-        releaseDate: 2024
+        journal: 2024 AES 5th International Conference on Automotive Audio
+        date: "2024"
         url:
         summary:
 
@@ -351,8 +352,8 @@ cv:
           - Daniele Foscarin
           - Michele Buccoli
           - Simone Pecorino
-        publisher: 2025 33rd European Signal Processing Conference (EUSIPCO)
-        releaseDate: 2025
+        journal: 2025 33rd European Signal Processing Conference (EUSIPCO)
+        date: "2025"
         url:
         summary:
 
@@ -362,8 +363,8 @@ cv:
           - Y. Du
           - C. Soendergaard J.
           - S. S. Cazzaniga
-        publisher: 2025 AES International Conference
-        releaseDate: 2025
+        journal: 2025 AES International Conference
+        date: "2025"
         url:
         summary:
     # Skills:
