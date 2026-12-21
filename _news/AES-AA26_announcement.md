@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I wil participate to the 6th AES conference on Automotive Audio in Detroit end of July 2026. See you there.
+I will participate in the 6th AES conference on Automotive Audio in Detroit at the end of July 2026. See you there.

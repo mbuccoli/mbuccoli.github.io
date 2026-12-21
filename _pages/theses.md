@@ -2,12 +2,12 @@
 layout: page
 permalink: /theses/
 title: theses
-description: List of theses I co-supervised..
+description: List of theses I co-supervised.
 nav: true
 nav_order: 3
 ---
 
-Theses since 2019 were conducted as internships at BdSound S.r.l. Apply <a href="http://bdsound.com/your-thesis">here</a> to be the next one.
+Theses since 2019 were conducted as internships at BdSound S.r.l. Apply <a href="https://www.bdsound.com/your-thesis-at-bdsound/">here</a> to be the next one.
 
 Theses before 2019 were conducted as a PhD student or post-doc at Politecnico di Milano.
 

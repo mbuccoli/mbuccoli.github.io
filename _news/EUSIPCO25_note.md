@@ -1,7 +1,7 @@
 ---
 layout: post
 title: A note from EUSIPCO25
-date: 2026-09-20 16:11:00-0400
+date: 2025-09-20 16:11:00-0400
 inline: false
 related_posts: false
 ---
