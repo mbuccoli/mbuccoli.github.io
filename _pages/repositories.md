@@ -4,7 +4,7 @@ permalink: /repositories/
 title: repo
 description: This is a selected list of repos of my projects.
 nav: true
-nav_order: 6
+nav_order: 4
 ---
 
 {% if site.data.repositories.github_users %}

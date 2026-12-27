@@ -79,6 +79,15 @@ cv:
           - internship on the active noise cancellation
 
     Projects:
+      - name: ACOUSTIC
+        summary: >
+          Industrial research project by BdSound, INVENTVM and the University of Pavia, funded by the Italian Ministry
+          of Enterprises and Made in Italy (MIMIT) and the European Union under the "Accordi per l'innovazione"
+          programme, developing integrated circuits, algorithms and mechano-acoustic technologies to turn generic
+          surfaces into highly efficient acoustic radiating elements through piezoelectric transducers.
+        highlights:
+          - audio algorithms and tuning for piezoelectric flat-panel loudspeaker reproduction
+          - demonstrators producing high-quality sound at very high energy efficiency from ordinary surfaces
       - name: WhoLoDance
         summary: >
           part of the Horizon2020 WholoDance, which sought to bridge the gap between traditional dance practice and cutting-edge 

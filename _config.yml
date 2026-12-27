@@ -109,8 +109,6 @@ collections:
     output: false
   theses:
     output: false
-  projects:
-    output: true
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
