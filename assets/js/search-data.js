@@ -23,12 +23,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/theses/";
           },
-        },{id: "nav-projects",
-          title: "projects",
-          description: "Research and industrial projects I have contributed to.",
+        },{id: "nav-repo",
+          title: "repo",
+          description: "This is a selected list of repos of my projects.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/projects/";
+            window.location.href = "/repositories/";
           },
         },{id: "nav-cv",
           title: "CV",
@@ -36,13 +36,6 @@ ninja.data = [{
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
-          },
-        },{id: "nav-repo",
-          title: "repo",
-          description: "This is a selected list of repos of my projects.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/repositories/";
           },
         },{id: "news-a-note-from-eusipco25",
           title: 'A note from EUSIPCO25',
@@ -57,12 +50,7 @@ ninja.data = [{
             },},{id: "news-i-will-participate-in-the-6th-aes-conference-on-automotive-audio-in-detroit-at-the-end-of-july-2026-see-you-there",
           title: 'I will participate in the 6th AES conference on Automotive Audio in Detroit...',
           description: "",
-          section: "News",},{id: "projects-acoustic",
-          title: 'ACOUSTIC',
-          description: "Integrated circuits, algorithms and mechano-acoustic technologies to turn generic surfaces into highly efficient acoustic radiating elements.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/acoustic.html";
-            },},{id: "theses-a-music-search-engine-based-on-a-contextual-related-semantic-model",
+          section: "News",},{id: "theses-a-music-search-engine-based-on-a-contextual-related-semantic-model",
           title: 'A music search engine based on a contextual related semantic model',
           description: "",
           section: "Theses",handler: () => {
