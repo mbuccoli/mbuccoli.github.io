@@ -11,8 +11,6 @@ Theses since 2019 were conducted as internships at BdSound S.r.l. Apply <a href=
 
 Theses before 2019 were conducted as a PhD student or post-doc at Politecnico di Milano.
 
-
-
 {% comment %} Group theses by the year portion of the date {% endcomment %}
 {% assign thesesByYear = site.theses | group_by_exp: "item", "item.date | date: '%Y'" | sort: "name" | reverse %}
 
@@ -27,11 +25,12 @@ Theses before 2019 were conducted as a PhD student or post-doc at Politecnico di
         <p><strong>{{thesis.author}}</strong> {% if thesis.abstracturl | trim %}
             | <a href="{{ thesis.abstracturl }}" target="_blank">Read the full abstract</a>{% endif %}
         </p>
-        
+
         <div class="thesis-content">
           {{ thesis.content }}
         </div>
       </div>
     {% endfor %}
+
   </section>
 {% endfor %}

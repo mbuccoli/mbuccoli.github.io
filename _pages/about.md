@@ -20,7 +20,6 @@ announcements:
   enabled: false # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
-
 ---
 
 Since 2019, I have served as a Senior Innovation Scientist at BdSound, where I spearhead the development of advanced speech-based solutions using machine and deep learning. In this role, I co-lead the innovation group, scout emerging technologies, and provide technical management for both internal and external projects. I am also dedicated to academic mentorship, co-supervising M.Sc. students.
