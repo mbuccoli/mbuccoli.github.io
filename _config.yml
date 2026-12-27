@@ -106,7 +106,7 @@ collections:
   news:
     defaults:
       layout: post
-    output: true
+    output: false
   theses:
     output: false
 
