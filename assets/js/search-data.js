@@ -140,6 +140,11 @@ ninja.data = [{
           description: "",
           section: "Theses",handler: () => {
               window.location.href = "/theses/grati_2025.html";
+            },},{id: "theses-real-time-wake-word-detection-in-automotive-environments-a-low-complexity-hybrid-approach-leveraging-synthesized-data",
+          title: 'Real-time Wake-Word Detection in automotive environments: a low-complexity hybrid approach leveraging synthesized data...',
+          description: "",
+          section: "Theses",handler: () => {
+              window.location.href = "/theses/guerrini_2026.html";
             },},{
         id: 'social-email',
         title: 'email',
