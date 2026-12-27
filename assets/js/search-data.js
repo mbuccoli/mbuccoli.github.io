@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-theses",
           title: "theses",
-          description: "List of theses I co-supervised..",
+          description: "List of theses I co-supervised.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/theses/";
@@ -37,10 +37,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "news-i-wil-participate-to-the-6th-aes-conference-on-automotive-audio-in-detroit-end-of-july-2026-see-you-there",
-          title: 'I wil participate to the 6th AES conference on Automotive Audio in Detroit...',
-          description: "",
-          section: "News",},{id: "news-a-note-from-eusipco25",
+        },{id: "news-a-note-from-eusipco25",
           title: 'A note from EUSIPCO25',
           description: "",
           section: "News",handler: () => {
@@ -50,7 +47,10 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/AES_italy25_note.html";
-            },},{id: "theses-a-music-search-engine-based-on-a-contextual-related-semantic-model",
+            },},{id: "news-i-will-participate-in-the-6th-aes-conference-on-automotive-audio-in-detroit-at-the-end-of-july-2026-see-you-there",
+          title: 'I will participate in the 6th AES conference on Automotive Audio in Detroit...',
+          description: "",
+          section: "News",},{id: "theses-a-music-search-engine-based-on-a-contextual-related-semantic-model",
           title: 'A music search engine based on a contextual related semantic model',
           description: "",
           section: "Theses",handler: () => {
